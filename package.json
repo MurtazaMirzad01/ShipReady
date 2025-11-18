@@ -28,7 +28,7 @@
     "node": ">=18.20.0"
   },
   "dependencies": {
-    "@prisma/client": "^5.11.0",
+    "@prisma/client": "^5.22.0",
     "@remix-run/dev": "^2.7.1",
     "@remix-run/node": "^2.7.1",
     "@remix-run/react": "^2.7.1",
@@ -55,7 +55,7 @@
     "eslint": "^8.42.0",
     "eslint-config-prettier": "^9.1.0",
     "prettier": "^3.2.4",
-    "prisma": "^6.19.0",
+    "prisma": "^5.22.0",
     "typescript": "^5.2.2",
     "vite": "^5.1.3"
   },
